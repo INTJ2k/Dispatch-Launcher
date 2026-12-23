@@ -13,16 +13,26 @@
 
 **[حمّل اللانشر](https://github.com/INTJ2k/Dispatch-Launcher/releases/latest/download/Dispatch-Launcher.exe)** وشغّله على طول، ما يحتاج تثبيت. ويندوز 10 أو 11، 64 بت. يحدّث نفسه لحاله، والدعم في [الدسكورد](https://discord.gg/ardip).
 
-![Dispatch Launcher](screen-ar.png)
+![الرئيسية](screen-ar.png)
+
+| المكتبة | الإعدادات |
+| --- | --- |
+| ![المكتبة](library-ar.png) | ![الإعدادات](settings-ar.png) |
 
 ## وش يسوي
 
 - يشغّل ألعابك من ستيم، أو سيرفر FiveM، أو أي ملف exe.
-- يضيف ويعطّل المودات لكل لعبة.
+- يضيف ويعطّل البورتات لكل لعبة.
 - يحفظ المفضلة وآخر مرة لعبت.
 
 ## English
 
-A Windows launcher for your Steam games, FiveM servers and any exe, with a mod manager. Arabic and English. Updates itself. **[Download](https://github.com/INTJ2k/Dispatch-Launcher/releases/latest/download/Dispatch-Launcher.exe)** for Windows 10 or 11, 64-bit.
+A Windows launcher for your Steam games, FiveM servers and any exe, with a ports manager. Arabic and English. Updates itself. **[Download](https://github.com/INTJ2k/Dispatch-Launcher/releases/latest/download/Dispatch-Launcher.exe)** for Windows 10 or 11, 64-bit.
+
+![Home](screen-en.png)
+
+| Library | Settings |
+| --- | --- |
+| ![Library](library-en.png) | ![Settings](settings-en.png) |
 
 مشروع غير رسمي، وغير تابع لـ Rockstar Games أو Take-Two Interactive.
